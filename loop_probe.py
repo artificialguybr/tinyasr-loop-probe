@@ -254,7 +254,7 @@ def main():
     ap.add_argument("--ntest", type=int, default=80)
     ap.add_argument("--stack", type=int, default=3)
     ap.add_argument("--lora-r", type=int, default=8)
-    ap.add_argument("--lr", type=float, default=1e-3)
+    ap.add_argument("--lr", type=float, default=5e-4)
     ap.add_argument("--eval-every", type=int, default=100)
     ap.add_argument("--fp16", action="store_true")
     ap.add_argument("--smoke", action="store_true", help="tiny random tensors, no data")
@@ -332,7 +332,7 @@ def main():
                 logits = head(o)
                 losses.append(float(ctc_loss(logits, ol, Y, Yl)))
                 hyps.extend(greedy(logits, ol, vocab))
-            print(f"[{tag}] {mode:5s} wer={wer(refs, hyps):6.2f} ctc_loss={np.mean(losses):.3f}", flush=True)
+            print(f"[{tag}] {mode:5s} wer={wer(refs, hyps):6.2f} ctc_loss={np.mean(losses):.3f} sample={hyps[0][:60]!r}", flush=True)
 
     evaluate("init")
     step = 0
@@ -353,12 +353,14 @@ def main():
             loss = 0.25 * l1_ + 0.75 * l2_ + 0.5 * F.relu(l2_ - l1_.detach())
         scaler.scale(loss).backward()
         scaler.unscale_(opt)
-        torch.nn.utils.clip_grad_norm_(trainable, 1.0)
+        gn = torch.nn.utils.clip_grad_norm_(trainable, 1.0)
+        if not torch.isfinite(gn):
+            print(f"step {step} NONFINITE grad norm {float(gn)}", flush=True)
         scaler.step(opt); scaler.update()
         step += 1
         if step % 20 == 0:
             print(f"step {step} loss {float(loss):.3f} (p1 {float(l1_):.3f} p2 {float(l2_):.3f}) "
-                  f"{time.time()-t0:.0f}s", flush=True)
+                  f"gn {float(gn):.2f} scale {scaler.get_scale():.0f} {time.time()-t0:.0f}s", flush=True)
         if step % args.eval_every == 0:
             evaluate(f"step{step}")
     evaluate("final")
