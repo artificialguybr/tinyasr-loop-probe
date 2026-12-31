@@ -42,6 +42,21 @@ from zipformer import Zipformer2
 from scaling import convert_num_channels
 from subsampling import Conv2dSubsampling
 from safetensors.torch import load_file
+import scaling as _scaling
+
+
+def _swoosh_r_fwd(x):
+    # stable log(1+exp(x-1)) - 0.08x - 0.31326: the original exp/log form overflows for x-1 > 88
+    # and its `where(inf -> x)` mask then yields 0*inf = nan in backward (torch ExpBackward0).
+    return torch.nn.functional.softplus(x - 1.0) - 0.08 * x - 0.313261687
+
+
+def _swoosh_l_fwd(x):
+    return torch.nn.functional.softplus(x - 4.0) - 0.08 * x - 0.035
+
+
+_scaling.SwooshRForward = _swoosh_r_fwd
+_scaling.SwooshLForward = _swoosh_l_fwd
 
 
 # ------------------------------------------------------------------ text / vocab
