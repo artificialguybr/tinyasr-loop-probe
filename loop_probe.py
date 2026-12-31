@@ -249,7 +249,7 @@ def main():
     ap.add_argument("--lang", default="en_us")
     ap.add_argument("--lang-id", type=int, default=0)
     ap.add_argument("--steps", type=int, default=400)
-    ap.add_argument("--bs", type=int, default=8)
+    ap.add_argument("--bs", type=int, default=1)
     ap.add_argument("--ntrain", type=int, default=1200)
     ap.add_argument("--ntest", type=int, default=80)
     ap.add_argument("--stack", type=int, default=3)
