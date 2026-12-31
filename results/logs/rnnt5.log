@@ -1,0 +1,343 @@
+device: cuda
+embed  missing: [] unexpected: []
+encoder missing: 0 [] unexpected: 0 []
+dec [] []
+joi [] []
+trainable: 316162
+loading fleurs en_us
+`trust_remote_code` is not supported anymore.
+Please check that the Hugging Face dataset 'google/fleurs' isn't based on a loading script and remove `trust_remote_code`.
+If the dataset is based on a loading script, please ask the dataset author to remove it and convert it to a standard format like Parquet.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+`trust_remote_code` is not supported anymore.
+Please check that the Hugging Face dataset 'google/fleurs' isn't based on a loading script and remove `trust_remote_code`.
+If the dataset is based on a loading script, please ask the dataset author to remove it and convert it to a standard format like Parquet.
+[init] pass1 wer=  9.58 cer=  4.66 sample='however due to the slow communication channels styles in the west coul'
+[init] loop  wer=  9.58 cer=  4.66 sample='however due to the slow communication channels styles in the west coul'
+[init] ref0 'however due to the slow communication channels styles in the west coul'
+step 10 loss 115.187 (l2 115.160) gn 34.97 |gate| 0.0002 lam 0.000 eta 0.000 9s
+step 20 loss 78.905 (l2 78.819) gn 32.84 |gate| 0.0009 lam 0.001 eta 0.000 16s
+step 30 loss 38.504 (l2 38.306) gn 37.68 |gate| 0.0020 lam 0.002 eta 0.001 24s
+step 40 loss 55.667 (l2 55.403) gn 52.26 |gate| 0.0033 lam 0.005 eta 0.002 32s
+step 50 loss 71.464 (l2 71.088) gn 60.81 |gate| 0.0046 lam 0.008 eta 0.002 39s
+step 60 loss 34.883 (l2 34.348) gn 64.06 |gate| 0.0056 lam 0.011 eta 0.003 47s
+step 70 loss 48.375 (l2 47.969) gn 68.96 |gate| 0.0065 lam 0.015 eta 0.003 55s
+step 80 loss 43.614 (l2 43.204) gn 84.37 |gate| 0.0073 lam 0.019 eta 0.004 64s
+step 90 loss 37.465 (l2 37.347) gn 84.37 |gate| 0.0082 lam 0.024 eta 0.004 71s
+step 100 loss 9.587 (l2 9.522) gn 93.51 |gate| 0.0094 lam 0.027 eta 0.005 80s
+step 110 loss 32.002 (l2 31.774) gn 81.53 |gate| 0.0105 lam 0.030 eta 0.005 89s
+step 120 loss 11.587 (l2 11.375) gn 91.06 |gate| 0.0114 lam 0.032 eta 0.005 97s
+step 130 loss 37.645 (l2 37.031) gn 74.79 |gate| 0.0120 lam 0.035 eta 0.005 104s
+step 140 loss 12.695 (l2 12.517) gn 80.09 |gate| 0.0124 lam 0.038 eta 0.005 112s
+[W1231 05:44:34.168421140 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2061500416 bytes (free: 1019019264, total: 15637086208).
+[W1231 05:44:35.670842992 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2107637760 bytes (free: 599588864, total: 15637086208).
+step 150 loss 7.434 (l2 7.322) gn 103.56 |gate| 0.0131 lam 0.042 eta 0.005 122s
+step 160 loss 51.949 (l2 51.687) gn 260.63 |gate| 0.0145 lam 0.045 eta 0.005 131s
+step 170 loss 21.304 (l2 20.669) gn 85.53 |gate| 0.0161 lam 0.047 eta 0.005 139s
+step 180 loss 11.078 (l2 10.570) gn 102.99 |gate| 0.0163 lam 0.050 eta 0.005 149s
+step 190 loss 36.401 (l2 36.088) gn 207.43 |gate| 0.0170 lam 0.055 eta 0.005 159s
+step 200 loss 17.467 (l2 17.344) gn 139.87 |gate| 0.0168 lam 0.059 eta 0.005 167s
+step 210 loss 10.957 (l2 10.949) gn 140.36 |gate| 0.0172 lam 0.062 eta 0.004 175s
+step 220 loss 20.311 (l2 19.807) gn 84.20 |gate| 0.0178 lam 0.064 eta 0.004 182s
+step 230 loss 20.626 (l2 20.025) gn 169.79 |gate| 0.0194 lam 0.067 eta 0.005 191s
+step 240 loss 20.617 (l2 19.983) gn 177.48 |gate| 0.0210 lam 0.070 eta 0.005 200s
+step 250 loss 19.691 (l2 18.866) gn 142.02 |gate| 0.0209 lam 0.072 eta 0.005 208s
+step 260 loss 6.829 (l2 6.712) gn 114.71 |gate| 0.0206 lam 0.074 eta 0.006 215s
+step 270 loss 11.109 (l2 11.069) gn 117.05 |gate| 0.0202 lam 0.076 eta 0.006 222s
+step 280 loss 8.168 (l2 7.916) gn 91.86 |gate| 0.0193 lam 0.078 eta 0.007 232s
+step 290 loss 6.600 (l2 6.406) gn 68.93 |gate| 0.0199 lam 0.080 eta 0.007 239s
+step 300 loss 21.345 (l2 21.220) gn 183.46 |gate| 0.0204 lam 0.083 eta 0.007 247s
+step 310 loss 4.453 (l2 4.216) gn 53.85 |gate| 0.0204 lam 0.085 eta 0.008 256s
+step 320 loss 8.144 (l2 6.709) gn 113.08 |gate| 0.0209 lam 0.087 eta 0.008 265s
+step 330 loss 8.826 (l2 8.755) gn 61.15 |gate| 0.0213 lam 0.090 eta 0.008 274s
+step 340 loss 7.181 (l2 6.998) gn 67.80 |gate| 0.0220 lam 0.093 eta 0.008 282s
+step 350 loss 17.074 (l2 16.405) gn 158.87 |gate| 0.0224 lam 0.095 eta 0.008 290s
+step 360 loss 7.516 (l2 6.792) gn 58.40 |gate| 0.0233 lam 0.099 eta 0.007 298s
+step 370 loss 10.151 (l2 9.781) gn 78.98 |gate| 0.0246 lam 0.105 eta 0.006 306s
+step 380 loss 22.503 (l2 22.037) gn 110.03 |gate| 0.0243 lam 0.109 eta 0.005 314s
+step 390 loss 1.858 (l2 1.672) gn 40.35 |gate| 0.0250 lam 0.113 eta 0.005 323s
+step 400 loss 3.526 (l2 3.302) gn 59.34 |gate| 0.0254 lam 0.116 eta 0.005 333s
+[W1231 05:48:19.648639273 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2107637760 bytes (free: 817692672, total: 15637086208).
+step 410 loss 5.344 (l2 5.318) gn 106.65 |gate| 0.0264 lam 0.119 eta 0.005 343s
+step 420 loss 12.530 (l2 12.163) gn 78.73 |gate| 0.0277 lam 0.123 eta 0.004 351s
+step 430 loss 17.013 (l2 16.396) gn 75.39 |gate| 0.0280 lam 0.126 eta 0.004 360s
+step 440 loss 3.786 (l2 3.218) gn 45.42 |gate| 0.0277 lam 0.128 eta 0.003 368s
+step 450 loss 17.362 (l2 17.347) gn 429.65 |gate| 0.0286 lam 0.131 eta 0.003 376s
+step 460 loss 8.235 (l2 7.860) gn 98.87 |gate| 0.0293 lam 0.135 eta 0.002 384s
+step 470 loss 7.547 (l2 6.969) gn 74.55 |gate| 0.0297 lam 0.137 eta 0.000 393s
+step 480 loss 5.819 (l2 5.430) gn 57.26 |gate| 0.0303 lam 0.141 eta -0.001 401s
+step 490 loss 8.543 (l2 8.175) gn 69.85 |gate| 0.0323 lam 0.144 eta -0.002 411s
+step 500 loss 16.028 (l2 16.022) gn 136.35 |gate| 0.0334 lam 0.148 eta -0.003 419s
+[step500] pass1 wer= 17.74 cer=  8.22 sample='however due to the slow communication channels styles in the west coul'
+[step500] loop  wer= 17.22 cer=  7.74 sample='however due to the slow communication channels styles in the west coul'
+[step500] ref0 'however due to the slow communication channels styles in the west coul'
+step 510 loss 2.819 (l2 2.340) gn 38.49 |gate| 0.0321 lam 0.152 eta -0.004 471s
+step 520 loss 10.730 (l2 10.260) gn 77.14 |gate| 0.0316 lam 0.155 eta -0.005 479s
+step 530 loss 17.101 (l2 15.673) gn 136.81 |gate| 0.0319 lam 0.158 eta -0.004 489s
+step 540 loss 7.844 (l2 7.813) gn 125.28 |gate| 0.0327 lam 0.162 eta -0.005 497s
+step 550 loss 14.261 (l2 13.973) gn 82.94 |gate| 0.0353 lam 0.166 eta -0.005 506s
+step 560 loss 10.578 (l2 10.350) gn 74.51 |gate| 0.0371 lam 0.169 eta -0.005 513s
+step 570 loss 5.097 (l2 4.848) gn 46.79 |gate| 0.0385 lam 0.172 eta -0.005 521s
+step 580 loss 2.723 (l2 2.380) gn 42.65 |gate| 0.0392 lam 0.175 eta -0.006 529s
+step 590 loss 4.809 (l2 3.996) gn 46.69 |gate| 0.0402 lam 0.178 eta -0.006 538s
+step 600 loss 3.408 (l2 3.118) gn 32.94 |gate| 0.0410 lam 0.183 eta -0.002 545s
+step 610 loss 11.455 (l2 11.187) gn 62.37 |gate| 0.0417 lam 0.188 eta 0.001 552s
+step 620 loss 8.111 (l2 7.229) gn 77.60 |gate| 0.0415 lam 0.191 eta 0.002 560s
+step 630 loss 22.688 (l2 22.604) gn 145.34 |gate| 0.0408 lam 0.195 eta 0.002 568s
+step 640 loss 5.932 (l2 5.685) gn 55.27 |gate| 0.0396 lam 0.197 eta 0.002 576s
+step 650 loss 11.933 (l2 11.740) gn 61.54 |gate| 0.0416 lam 0.199 eta 0.002 583s
+step 660 loss 7.135 (l2 7.019) gn 66.11 |gate| 0.0419 lam 0.202 eta 0.002 591s
+step 670 loss 18.686 (l2 18.614) gn 141.76 |gate| 0.0418 lam 0.206 eta 0.002 600s
+step 680 loss 12.502 (l2 11.430) gn 62.08 |gate| 0.0432 lam 0.211 eta 0.001 608s
+step 690 loss 7.092 (l2 6.669) gn 46.27 |gate| 0.0445 lam 0.216 eta 0.001 616s
+step 700 loss 4.883 (l2 3.943) gn 38.50 |gate| 0.0457 lam 0.221 eta 0.000 624s
+step 710 loss 4.064 (l2 3.716) gn 42.17 |gate| 0.0472 lam 0.226 eta -0.000 631s
+step 720 loss 8.181 (l2 7.860) gn 71.92 |gate| 0.0485 lam 0.230 eta -0.001 640s
+step 730 loss 4.274 (l2 3.798) gn 38.54 |gate| 0.0476 lam 0.233 eta -0.001 648s
+step 740 loss 9.482 (l2 8.853) gn 70.80 |gate| 0.0486 lam 0.237 eta -0.001 655s
+step 750 loss 12.340 (l2 11.781) gn 104.99 |gate| 0.0504 lam 0.240 eta -0.002 664s
+step 760 loss 7.366 (l2 7.139) gn 60.28 |gate| 0.0519 lam 0.244 eta -0.002 673s
+step 770 loss 16.160 (l2 14.394) gn 99.01 |gate| 0.0519 lam 0.248 eta -0.003 681s
+step 780 loss 13.468 (l2 12.670) gn 101.73 |gate| 0.0523 lam 0.251 eta -0.003 690s
+step 790 loss 9.325 (l2 8.521) gn 56.49 |gate| 0.0531 lam 0.254 eta -0.003 700s
+step 800 loss 3.313 (l2 2.966) gn 38.39 |gate| 0.0524 lam 0.258 eta -0.003 708s
+step 810 loss 4.650 (l2 4.267) gn 52.68 |gate| 0.0513 lam 0.261 eta -0.003 717s
+step 820 loss 2.391 (l2 2.213) gn 34.84 |gate| 0.0505 lam 0.265 eta -0.004 725s
+step 830 loss 22.185 (l2 21.851) gn 105.51 |gate| 0.0521 lam 0.269 eta -0.005 733s
+step 840 loss 10.260 (l2 10.097) gn 60.92 |gate| 0.0531 lam 0.274 eta -0.005 740s
+step 850 loss 1.226 (l2 1.142) gn 19.65 |gate| 0.0544 lam 0.279 eta -0.006 748s
+step 860 loss 15.014 (l2 13.765) gn 79.74 |gate| 0.0553 lam 0.284 eta -0.006 756s
+step 870 loss 13.673 (l2 13.002) gn 71.00 |gate| 0.0558 lam 0.287 eta -0.006 764s
+step 880 loss 11.509 (l2 10.426) gn 75.86 |gate| 0.0557 lam 0.288 eta -0.006 772s
+step 890 loss 7.830 (l2 7.641) gn 55.04 |gate| 0.0560 lam 0.291 eta -0.006 780s
+step 900 loss 2.680 (l2 2.458) gn 38.57 |gate| 0.0550 lam 0.295 eta -0.006 789s
+step 910 loss 8.667 (l2 7.753) gn 81.28 |gate| 0.0553 lam 0.299 eta -0.007 797s
+step 920 loss 4.642 (l2 4.239) gn 48.06 |gate| 0.0565 lam 0.303 eta -0.007 806s
+step 930 loss 9.595 (l2 9.020) gn 55.19 |gate| 0.0574 lam 0.308 eta -0.008 814s
+step 940 loss 31.094 (l2 30.489) gn 78.68 |gate| 0.0583 lam 0.310 eta -0.008 823s
+step 950 loss 21.159 (l2 20.373) gn 82.74 |gate| 0.0588 lam 0.315 eta -0.008 831s
+step 960 loss 1.064 (l2 0.869) gn 18.18 |gate| 0.0586 lam 0.318 eta -0.009 839s
+step 970 loss 4.078 (l2 3.494) gn 42.14 |gate| 0.0589 lam 0.322 eta -0.009 847s
+step 980 loss 16.547 (l2 15.404) gn 67.01 |gate| 0.0585 lam 0.326 eta -0.009 856s
+step 990 loss 6.058 (l2 5.407) gn 64.75 |gate| 0.0578 lam 0.330 eta -0.010 864s
+step 1000 loss 6.122 (l2 5.410) gn 43.84 |gate| 0.0587 lam 0.334 eta -0.010 873s
+[step1000] pass1 wer= 17.22 cer=  7.94 sample='however due to the slow communication channels styles in the west coul'
+[step1000] loop  wer= 16.75 cer=  7.67 sample='however due to the slow communication channels styles in the west coul'
+[step1000] ref0 'however due to the slow communication channels styles in the west coul'
+step 1010 loss 3.800 (l2 3.519) gn 45.79 |gate| 0.0596 lam 0.337 eta -0.010 925s
+step 1020 loss 18.887 (l2 18.525) gn 63.59 |gate| 0.0591 lam 0.341 eta -0.011 934s
+step 1030 loss 13.851 (l2 12.434) gn 70.72 |gate| 0.0606 lam 0.344 eta -0.011 943s
+step 1040 loss 5.548 (l2 5.085) gn 36.82 |gate| 0.0625 lam 0.348 eta -0.011 952s
+step 1050 loss 2.533 (l2 2.195) gn 26.05 |gate| 0.0637 lam 0.351 eta -0.012 961s
+step 1060 loss 4.018 (l2 3.478) gn 38.22 |gate| 0.0636 lam 0.354 eta -0.012 969s
+step 1070 loss 4.165 (l2 3.602) gn 40.68 |gate| 0.0640 lam 0.356 eta -0.013 979s
+step 1080 loss 15.314 (l2 13.727) gn 77.09 |gate| 0.0641 lam 0.360 eta -0.013 987s
+step 1090 loss 2.156 (l2 1.771) gn 32.93 |gate| 0.0634 lam 0.363 eta -0.014 996s
+step 1100 loss 15.644 (l2 14.767) gn 97.24 |gate| 0.0620 lam 0.366 eta -0.014 1004s
+step 1110 loss 3.028 (l2 2.534) gn 32.36 |gate| 0.0624 lam 0.369 eta -0.015 1012s
+step 1120 loss 4.327 (l2 4.069) gn 46.94 |gate| 0.0640 lam 0.371 eta -0.015 1020s
+step 1130 loss 14.586 (l2 13.986) gn 79.75 |gate| 0.0654 lam 0.374 eta -0.015 1029s
+step 1140 loss 9.636 (l2 8.948) gn 79.30 |gate| 0.0651 lam 0.378 eta -0.016 1038s
+step 1150 loss 13.582 (l2 13.185) gn 80.81 |gate| 0.0651 lam 0.381 eta -0.016 1048s
+step 1160 loss 3.222 (l2 2.557) gn 47.69 |gate| 0.0653 lam 0.384 eta -0.017 1056s
+step 1170 loss 3.405 (l2 3.085) gn 42.52 |gate| 0.0649 lam 0.388 eta -0.017 1065s
+step 1180 loss 4.012 (l2 3.242) gn 39.42 |gate| 0.0665 lam 0.391 eta -0.018 1072s
+step 1190 loss 7.941 (l2 6.237) gn 58.53 |gate| 0.0679 lam 0.394 eta -0.018 1082s
+step 1200 loss 6.384 (l2 5.978) gn 56.25 |gate| 0.0694 lam 0.398 eta -0.019 1092s
+step 1210 loss 3.029 (l2 2.591) gn 28.54 |gate| 0.0693 lam 0.401 eta -0.020 1101s
+step 1220 loss 5.463 (l2 4.592) gn 41.91 |gate| 0.0696 lam 0.405 eta -0.020 1109s
+step 1230 loss 7.232 (l2 5.670) gn 66.82 |gate| 0.0696 lam 0.409 eta -0.021 1117s
+step 1240 loss 1.917 (l2 1.598) gn 31.84 |gate| 0.0708 lam 0.413 eta -0.022 1125s
+step 1250 loss 6.592 (l2 5.468) gn 62.75 |gate| 0.0717 lam 0.418 eta -0.022 1133s
+step 1260 loss 9.209 (l2 8.558) gn 56.37 |gate| 0.0719 lam 0.421 eta -0.022 1143s
+step 1270 loss 14.202 (l2 14.185) gn 84.73 |gate| 0.0722 lam 0.425 eta -0.022 1150s
+step 1280 loss 10.305 (l2 9.992) gn 49.87 |gate| 0.0730 lam 0.428 eta -0.023 1158s
+step 1290 loss 28.436 (l2 27.656) gn 83.43 |gate| 0.0737 lam 0.430 eta -0.023 1165s
+step 1300 loss 10.161 (l2 9.301) gn 47.30 |gate| 0.0741 lam 0.433 eta -0.024 1173s
+step 1310 loss 3.308 (l2 3.192) gn 31.85 |gate| 0.0754 lam 0.436 eta -0.024 1182s
+step 1320 loss 7.671 (l2 6.874) gn 50.94 |gate| 0.0765 lam 0.438 eta -0.024 1191s
+step 1330 loss 8.656 (l2 7.843) gn 96.84 |gate| 0.0779 lam 0.441 eta -0.024 1200s
+step 1340 loss 3.284 (l2 2.965) gn 38.82 |gate| 0.0778 lam 0.444 eta -0.025 1208s
+step 1350 loss 7.964 (l2 7.439) gn 48.47 |gate| 0.0779 lam 0.447 eta -0.025 1216s
+step 1360 loss 12.982 (l2 12.856) gn 59.89 |gate| 0.0777 lam 0.450 eta -0.026 1225s
+step 1370 loss 1.014 (l2 0.953) gn 17.33 |gate| 0.0783 lam 0.452 eta -0.026 1233s
+step 1380 loss 7.620 (l2 6.727) gn 68.93 |gate| 0.0796 lam 0.455 eta -0.027 1242s
+step 1390 loss 5.731 (l2 5.046) gn 60.23 |gate| 0.0805 lam 0.457 eta -0.027 1250s
+step 1400 loss 0.829 (l2 0.824) gn 19.93 |gate| 0.0816 lam 0.460 eta -0.028 1258s
+step 1410 loss 6.569 (l2 4.599) gn 42.95 |gate| 0.0831 lam 0.462 eta -0.028 1266s
+step 1420 loss 5.596 (l2 4.231) gn 48.48 |gate| 0.0842 lam 0.465 eta -0.029 1274s
+step 1430 loss 4.094 (l2 3.989) gn 38.43 |gate| 0.0840 lam 0.467 eta -0.030 1281s
+step 1440 loss 19.258 (l2 18.017) gn 82.26 |gate| 0.0830 lam 0.470 eta -0.030 1290s
+step 1450 loss 16.104 (l2 15.842) gn 99.07 |gate| 0.0823 lam 0.473 eta -0.031 1299s
+step 1460 loss 1.490 (l2 0.582) gn 14.10 |gate| 0.0832 lam 0.476 eta -0.032 1307s
+step 1470 loss 6.541 (l2 5.516) gn 47.26 |gate| 0.0835 lam 0.478 eta -0.032 1315s
+step 1480 loss 14.638 (l2 13.061) gn 82.20 |gate| 0.0829 lam 0.481 eta -0.033 1323s
+step 1490 loss 6.476 (l2 6.057) gn 37.74 |gate| 0.0820 lam 0.483 eta -0.033 1332s
+step 1500 loss 11.345 (l2 10.883) gn 73.97 |gate| 0.0818 lam 0.486 eta -0.034 1340s
+[step1500] pass1 wer= 16.51 cer=  7.77 sample='however due to the slow communication channels styles in the west coul'
+[step1500] loop  wer= 15.98 cer=  7.22 sample='however due to the slow communication channels styles in the west coul'
+[step1500] ref0 'however due to the slow communication channels styles in the west coul'
+step 1510 loss 4.426 (l2 3.806) gn 35.11 |gate| 0.0823 lam 0.488 eta -0.034 1390s
+step 1520 loss 9.488 (l2 8.125) gn 73.91 |gate| 0.0821 lam 0.490 eta -0.034 1399s
+step 1530 loss 1.261 (l2 0.718) gn 13.70 |gate| 0.0835 lam 0.491 eta -0.034 1406s
+step 1540 loss 8.857 (l2 8.705) gn 94.38 |gate| 0.0852 lam 0.493 eta -0.034 1415s
+step 1550 loss 2.640 (l2 2.515) gn 28.07 |gate| 0.0858 lam 0.494 eta -0.035 1422s
+step 1560 loss 5.629 (l2 4.965) gn 67.73 |gate| 0.0859 lam 0.496 eta -0.035 1431s
+step 1570 loss 5.794 (l2 4.601) gn 44.86 |gate| 0.0859 lam 0.498 eta -0.035 1441s
+step 1580 loss 16.501 (l2 15.422) gn 49.84 |gate| 0.0852 lam 0.499 eta -0.035 1450s
+step 1590 loss 5.789 (l2 5.474) gn 44.60 |gate| 0.0856 lam 0.502 eta -0.036 1459s
+step 1600 loss 2.614 (l2 2.124) gn 28.17 |gate| 0.0859 lam 0.504 eta -0.036 1466s
+step 1610 loss 4.461 (l2 3.838) gn 37.99 |gate| 0.0859 lam 0.506 eta -0.037 1474s
+step 1620 loss 1.867 (l2 1.202) gn 29.23 |gate| 0.0859 lam 0.508 eta -0.037 1482s
+step 1630 loss 10.977 (l2 10.117) gn 57.72 |gate| 0.0855 lam 0.510 eta -0.038 1490s
+step 1640 loss 3.095 (l2 2.480) gn 32.74 |gate| 0.0849 lam 0.512 eta -0.039 1498s
+step 1650 loss 7.978 (l2 6.591) gn 41.94 |gate| 0.0851 lam 0.514 eta -0.040 1506s
+step 1660 loss 1.385 (l2 0.902) gn 22.82 |gate| 0.0856 lam 0.516 eta -0.040 1515s
+step 1670 loss 2.173 (l2 1.521) gn 27.62 |gate| 0.0863 lam 0.519 eta -0.040 1523s
+step 1680 loss 3.676 (l2 2.673) gn 28.30 |gate| 0.0871 lam 0.522 eta -0.041 1531s
+step 1690 loss 5.005 (l2 3.769) gn 50.32 |gate| 0.0876 lam 0.525 eta -0.042 1539s
+step 1700 loss 3.226 (l2 2.561) gn 32.51 |gate| 0.0883 lam 0.527 eta -0.043 1547s
+step 1710 loss 3.204 (l2 2.675) gn 34.87 |gate| 0.0887 lam 0.529 eta -0.044 1554s
+step 1720 loss 9.218 (l2 8.691) gn 68.60 |gate| 0.0896 lam 0.530 eta -0.044 1564s
+step 1730 loss 3.229 (l2 2.358) gn 32.82 |gate| 0.0901 lam 0.532 eta -0.044 1572s
+step 1740 loss 1.886 (l2 1.370) gn 26.49 |gate| 0.0901 lam 0.533 eta -0.045 1580s
+step 1750 loss 7.980 (l2 6.422) gn 55.66 |gate| 0.0900 lam 0.534 eta -0.045 1588s
+step 1760 loss 8.248 (l2 5.833) gn 47.27 |gate| 0.0898 lam 0.536 eta -0.046 1597s
+step 1770 loss 5.409 (l2 4.040) gn 40.19 |gate| 0.0898 lam 0.538 eta -0.047 1604s
+step 1780 loss 6.646 (l2 6.134) gn 52.55 |gate| 0.0898 lam 0.541 eta -0.048 1612s
+step 1790 loss 1.113 (l2 1.109) gn 21.39 |gate| 0.0894 lam 0.543 eta -0.048 1620s
+step 1800 loss 2.328 (l2 2.247) gn 31.73 |gate| 0.0894 lam 0.544 eta -0.048 1628s
+step 1810 loss 3.174 (l2 2.368) gn 31.37 |gate| 0.0894 lam 0.546 eta -0.049 1637s
+step 1820 loss 9.475 (l2 8.357) gn 63.38 |gate| 0.0899 lam 0.548 eta -0.049 1644s
+step 1830 loss 1.837 (l2 1.387) gn 24.88 |gate| 0.0901 lam 0.549 eta -0.049 1652s
+step 1840 loss 6.895 (l2 5.293) gn 48.62 |gate| 0.0904 lam 0.551 eta -0.049 1661s
+step 1850 loss 8.585 (l2 7.830) gn 40.92 |gate| 0.0905 lam 0.553 eta -0.050 1670s
+step 1860 loss 23.908 (l2 21.771) gn 76.46 |gate| 0.0898 lam 0.554 eta -0.050 1679s
+step 1870 loss 5.653 (l2 4.071) gn 41.86 |gate| 0.0898 lam 0.555 eta -0.050 1687s
+step 1880 loss 1.881 (l2 1.578) gn 24.28 |gate| 0.0899 lam 0.556 eta -0.050 1695s
+step 1890 loss 5.593 (l2 5.180) gn 37.08 |gate| 0.0898 lam 0.558 eta -0.051 1703s
+step 1900 loss 9.638 (l2 8.769) gn 52.83 |gate| 0.0894 lam 0.559 eta -0.051 1711s
+step 1910 loss 4.636 (l2 3.301) gn 41.30 |gate| 0.0886 lam 0.561 eta -0.052 1719s
+step 1920 loss 2.763 (l2 2.058) gn 34.69 |gate| 0.0883 lam 0.562 eta -0.052 1726s
+step 1930 loss 2.421 (l2 1.449) gn 29.61 |gate| 0.0879 lam 0.563 eta -0.053 1734s
+step 1940 loss 3.842 (l2 3.198) gn 35.63 |gate| 0.0880 lam 0.564 eta -0.053 1742s
+step 1950 loss 1.953 (l2 1.925) gn 31.55 |gate| 0.0884 lam 0.565 eta -0.053 1751s
+step 1960 loss 6.461 (l2 5.343) gn 62.16 |gate| 0.0882 lam 0.567 eta -0.054 1758s
+step 1970 loss 7.522 (l2 6.391) gn 49.70 |gate| 0.0877 lam 0.568 eta -0.054 1767s
+step 1980 loss 3.306 (l2 2.502) gn 37.97 |gate| 0.0873 lam 0.570 eta -0.054 1775s
+step 1990 loss 14.599 (l2 12.869) gn 182.17 |gate| 0.0874 lam 0.570 eta -0.055 1785s
+step 2000 loss 9.471 (l2 9.103) gn 46.57 |gate| 0.0878 lam 0.571 eta -0.055 1796s
+[step2000] pass1 wer= 17.10 cer=  7.98 sample='however due to the slow communication channels styles in the west coul'
+[step2000] loop  wer= 15.57 cer=  7.08 sample='however due to the slow communication channels styles in the west coul'
+[step2000] ref0 'however due to the slow communication channels styles in the west coul'
+step 2010 loss 1.330 (l2 1.238) gn 20.31 |gate| 0.0882 lam 0.573 eta -0.055 1848s
+step 2020 loss 1.190 (l2 0.982) gn 22.34 |gate| 0.0886 lam 0.574 eta -0.056 1858s
+step 2030 loss 2.233 (l2 1.817) gn 31.05 |gate| 0.0888 lam 0.576 eta -0.056 1868s
+step 2040 loss 5.917 (l2 5.151) gn 62.41 |gate| 0.0889 lam 0.577 eta -0.056 1877s
+step 2050 loss 6.797 (l2 5.768) gn 43.37 |gate| 0.0891 lam 0.578 eta -0.056 1886s
+step 2060 loss 2.367 (l2 1.555) gn 29.48 |gate| 0.0891 lam 0.579 eta -0.056 1893s
+step 2070 loss 4.558 (l2 2.995) gn 35.77 |gate| 0.0893 lam 0.580 eta -0.056 1903s
+step 2080 loss 8.479 (l2 7.030) gn 54.80 |gate| 0.0897 lam 0.581 eta -0.056 1911s
+step 2090 loss 12.427 (l2 11.045) gn 71.80 |gate| 0.0902 lam 0.582 eta -0.057 1919s
+step 2100 loss 3.959 (l2 3.223) gn 30.36 |gate| 0.0907 lam 0.583 eta -0.057 1927s
+step 2110 loss 2.695 (l2 1.723) gn 21.74 |gate| 0.0911 lam 0.584 eta -0.058 1935s
+step 2120 loss 0.704 (l2 0.456) gn 10.57 |gate| 0.0912 lam 0.585 eta -0.058 1942s
+step 2130 loss 7.341 (l2 6.900) gn 51.57 |gate| 0.0913 lam 0.586 eta -0.058 1949s
+step 2140 loss 13.132 (l2 11.632) gn 59.47 |gate| 0.0913 lam 0.587 eta -0.059 1956s
+step 2150 loss 2.989 (l2 2.277) gn 46.41 |gate| 0.0911 lam 0.588 eta -0.059 1965s
+step 2160 loss 7.316 (l2 5.651) gn 45.14 |gate| 0.0910 lam 0.589 eta -0.059 1973s
+step 2170 loss 7.727 (l2 6.237) gn 46.87 |gate| 0.0911 lam 0.590 eta -0.060 1982s
+step 2180 loss 3.477 (l2 3.038) gn 35.20 |gate| 0.0912 lam 0.591 eta -0.060 1990s
+step 2190 loss 10.059 (l2 8.408) gn 53.58 |gate| 0.0912 lam 0.592 eta -0.061 1999s
+step 2200 loss 2.743 (l2 2.288) gn 38.80 |gate| 0.0915 lam 0.593 eta -0.061 2007s
+step 2210 loss 12.180 (l2 11.014) gn 73.40 |gate| 0.0916 lam 0.594 eta -0.062 2015s
+step 2220 loss 3.995 (l2 3.828) gn 39.69 |gate| 0.0912 lam 0.595 eta -0.062 2022s
+step 2230 loss 4.618 (l2 3.629) gn 53.68 |gate| 0.0905 lam 0.596 eta -0.063 2032s
+step 2240 loss 20.529 (l2 18.987) gn 70.01 |gate| 0.0904 lam 0.597 eta -0.063 2039s
+step 2250 loss 2.474 (l2 1.852) gn 31.04 |gate| 0.0906 lam 0.597 eta -0.063 2048s
+step 2260 loss 2.264 (l2 2.117) gn 35.86 |gate| 0.0907 lam 0.598 eta -0.064 2055s
+step 2270 loss 7.107 (l2 5.918) gn 54.36 |gate| 0.0909 lam 0.599 eta -0.064 2062s
+step 2280 loss 9.795 (l2 8.318) gn 51.69 |gate| 0.0913 lam 0.600 eta -0.064 2070s
+step 2290 loss 3.474 (l2 2.730) gn 32.00 |gate| 0.0914 lam 0.601 eta -0.064 2079s
+step 2300 loss 3.638 (l2 2.464) gn 31.69 |gate| 0.0917 lam 0.601 eta -0.065 2087s
+step 2310 loss 8.523 (l2 8.128) gn 46.75 |gate| 0.0920 lam 0.602 eta -0.065 2094s
+step 2320 loss 3.810 (l2 3.215) gn 39.21 |gate| 0.0918 lam 0.603 eta -0.065 2102s
+step 2330 loss 8.090 (l2 7.120) gn 43.34 |gate| 0.0916 lam 0.603 eta -0.065 2111s
+step 2340 loss 1.303 (l2 0.648) gn 13.92 |gate| 0.0918 lam 0.604 eta -0.065 2121s
+step 2350 loss 6.565 (l2 4.786) gn 38.41 |gate| 0.0923 lam 0.604 eta -0.066 2129s
+step 2360 loss 22.327 (l2 19.936) gn 97.07 |gate| 0.0924 lam 0.605 eta -0.066 2137s
+step 2370 loss 34.163 (l2 32.101) gn 174.71 |gate| 0.0924 lam 0.606 eta -0.066 2148s
+step 2380 loss 3.160 (l2 1.708) gn 29.47 |gate| 0.0924 lam 0.607 eta -0.067 2156s
+step 2390 loss 3.523 (l2 2.144) gn 38.87 |gate| 0.0924 lam 0.607 eta -0.067 2164s
+step 2400 loss 5.181 (l2 4.591) gn 41.20 |gate| 0.0924 lam 0.608 eta -0.068 2172s
+step 2410 loss 6.093 (l2 4.867) gn 44.60 |gate| 0.0924 lam 0.608 eta -0.068 2181s
+step 2420 loss 7.268 (l2 5.522) gn 77.99 |gate| 0.0927 lam 0.609 eta -0.068 2190s
+step 2430 loss 8.104 (l2 5.587) gn 50.57 |gate| 0.0932 lam 0.609 eta -0.068 2199s
+step 2440 loss 13.924 (l2 13.802) gn 91.37 |gate| 0.0935 lam 0.610 eta -0.068 2208s
+step 2450 loss 2.146 (l2 1.744) gn 29.12 |gate| 0.0933 lam 0.610 eta -0.068 2216s
+step 2460 loss 2.624 (l2 1.652) gn 27.39 |gate| 0.0932 lam 0.610 eta -0.068 2224s
+step 2470 loss 3.148 (l2 2.529) gn 21.56 |gate| 0.0932 lam 0.611 eta -0.068 2233s
+step 2480 loss 3.795 (l2 2.946) gn 30.69 |gate| 0.0932 lam 0.611 eta -0.069 2240s
+step 2490 loss 12.476 (l2 11.310) gn 92.77 |gate| 0.0933 lam 0.612 eta -0.069 2250s
+step 2500 loss 5.781 (l2 5.061) gn 40.76 |gate| 0.0934 lam 0.612 eta -0.069 2259s
+[step2500] pass1 wer= 16.39 cer=  7.58 sample='however due to the slow communication channels styles in the west coul'
+[step2500] loop  wer= 15.98 cer=  7.38 sample='however due to the slow communication channels styles in the west coul'
+[step2500] ref0 'however due to the slow communication channels styles in the west coul'
+step 2510 loss 6.792 (l2 5.035) gn 106.44 |gate| 0.0935 lam 0.612 eta -0.069 2311s
+step 2520 loss 4.220 (l2 3.198) gn 45.84 |gate| 0.0935 lam 0.613 eta -0.070 2318s
+step 2530 loss 7.965 (l2 7.128) gn 47.02 |gate| 0.0937 lam 0.613 eta -0.070 2327s
+step 2540 loss 7.396 (l2 6.658) gn 50.65 |gate| 0.0938 lam 0.614 eta -0.070 2335s
+step 2550 loss 2.193 (l2 1.463) gn 30.08 |gate| 0.0939 lam 0.614 eta -0.070 2344s
+step 2560 loss 11.968 (l2 11.103) gn 52.63 |gate| 0.0939 lam 0.615 eta -0.071 2352s
+step 2570 loss 3.161 (l2 2.406) gn 31.72 |gate| 0.0939 lam 0.615 eta -0.071 2360s
+step 2580 loss 7.147 (l2 6.932) gn 40.62 |gate| 0.0940 lam 0.616 eta -0.071 2368s
+step 2590 loss 2.667 (l2 2.034) gn 25.22 |gate| 0.0941 lam 0.616 eta -0.071 2377s
+step 2600 loss 5.561 (l2 3.710) gn 46.06 |gate| 0.0942 lam 0.616 eta -0.071 2386s
+step 2610 loss 13.749 (l2 11.664) gn 61.31 |gate| 0.0942 lam 0.617 eta -0.071 2395s
+step 2620 loss 2.033 (l2 1.992) gn 28.89 |gate| 0.0943 lam 0.617 eta -0.071 2404s
+step 2630 loss 3.016 (l2 2.573) gn 19.08 |gate| 0.0945 lam 0.617 eta -0.072 2413s
+step 2640 loss 25.840 (l2 23.542) gn 140.19 |gate| 0.0947 lam 0.618 eta -0.072 2421s
+step 2650 loss 9.969 (l2 9.851) gn 53.71 |gate| 0.0948 lam 0.618 eta -0.072 2428s
+step 2660 loss 10.090 (l2 8.232) gn 119.15 |gate| 0.0948 lam 0.618 eta -0.072 2437s
+step 2670 loss 3.917 (l2 3.385) gn 38.56 |gate| 0.0949 lam 0.618 eta -0.072 2445s
+step 2680 loss 5.999 (l2 4.155) gn 44.23 |gate| 0.0949 lam 0.619 eta -0.072 2453s
+step 2690 loss 1.516 (l2 1.489) gn 24.59 |gate| 0.0949 lam 0.619 eta -0.072 2460s
+step 2700 loss 6.659 (l2 6.031) gn 47.83 |gate| 0.0949 lam 0.619 eta -0.072 2469s
+step 2710 loss 8.133 (l2 6.535) gn 54.94 |gate| 0.0949 lam 0.619 eta -0.072 2477s
+step 2720 loss 7.690 (l2 5.839) gn 63.30 |gate| 0.0950 lam 0.620 eta -0.072 2487s
+step 2730 loss 4.575 (l2 3.731) gn 43.73 |gate| 0.0950 lam 0.620 eta -0.072 2495s
+step 2740 loss 6.928 (l2 5.367) gn 33.54 |gate| 0.0949 lam 0.620 eta -0.072 2503s
+step 2750 loss 5.229 (l2 4.291) gn 35.11 |gate| 0.0949 lam 0.620 eta -0.073 2511s
+step 2760 loss 3.062 (l2 2.061) gn 31.60 |gate| 0.0949 lam 0.621 eta -0.073 2519s
+step 2770 loss 4.341 (l2 2.603) gn 39.19 |gate| 0.0950 lam 0.621 eta -0.073 2527s
+step 2780 loss 11.046 (l2 10.499) gn 63.48 |gate| 0.0951 lam 0.621 eta -0.073 2537s
+step 2790 loss 3.506 (l2 2.552) gn 37.89 |gate| 0.0952 lam 0.621 eta -0.073 2545s
+step 2800 loss 1.467 (l2 0.820) gn 18.56 |gate| 0.0952 lam 0.622 eta -0.073 2552s
+step 2810 loss 11.557 (l2 10.568) gn 60.47 |gate| 0.0952 lam 0.622 eta -0.073 2559s
+step 2820 loss 19.820 (l2 17.501) gn 71.19 |gate| 0.0952 lam 0.622 eta -0.073 2567s
+step 2830 loss 0.277 (l2 0.248) gn 3.85 |gate| 0.0953 lam 0.622 eta -0.073 2576s
+step 2840 loss 1.202 (l2 0.724) gn 16.73 |gate| 0.0953 lam 0.622 eta -0.073 2586s
+step 2850 loss 11.568 (l2 10.023) gn 68.08 |gate| 0.0953 lam 0.622 eta -0.074 2594s
+step 2860 loss 1.672 (l2 1.007) gn 21.85 |gate| 0.0954 lam 0.622 eta -0.074 2603s
+step 2870 loss 4.311 (l2 2.566) gn 36.75 |gate| 0.0954 lam 0.623 eta -0.074 2611s
+step 2880 loss 10.096 (l2 9.299) gn 54.07 |gate| 0.0954 lam 0.623 eta -0.074 2618s
+step 2890 loss 6.362 (l2 3.832) gn 42.34 |gate| 0.0954 lam 0.623 eta -0.074 2627s
+step 2900 loss 3.578 (l2 2.654) gn 34.18 |gate| 0.0953 lam 0.623 eta -0.074 2635s
+step 2910 loss 6.783 (l2 4.680) gn 36.93 |gate| 0.0953 lam 0.623 eta -0.074 2643s
+step 2920 loss 9.555 (l2 8.017) gn 60.48 |gate| 0.0953 lam 0.623 eta -0.074 2652s
+step 2930 loss 4.056 (l2 3.083) gn 30.77 |gate| 0.0954 lam 0.624 eta -0.074 2660s
+step 2940 loss 1.792 (l2 1.699) gn 21.10 |gate| 0.0954 lam 0.624 eta -0.074 2668s
+step 2950 loss 5.826 (l2 4.960) gn 31.90 |gate| 0.0954 lam 0.624 eta -0.074 2675s
+step 2960 loss 7.963 (l2 6.873) gn 59.91 |gate| 0.0955 lam 0.624 eta -0.074 2684s
+step 2970 loss 5.776 (l2 4.137) gn 46.78 |gate| 0.0955 lam 0.624 eta -0.075 2692s
+step 2980 loss 6.131 (l2 4.498) gn 39.06 |gate| 0.0955 lam 0.624 eta -0.075 2702s
+step 2990 loss 6.435 (l2 5.269) gn 48.69 |gate| 0.0955 lam 0.624 eta -0.075 2710s
+step 3000 loss 3.092 (l2 2.394) gn 23.25 |gate| 0.0955 lam 0.625 eta -0.075 2717s
+[step3000] pass1 wer= 16.63 cer=  7.79 sample='however due to the slow communication channels styles in the west coul'
+[step3000] loop  wer= 15.86 cer=  7.33 sample='however due to the slow communication channels styles in the west coul'
+[step3000] ref0 'however due to the slow communication channels styles in the west coul'
+[final] pass1 wer= 16.63 cer=  7.79 sample='however due to the slow communication channels styles in the west coul'
+[final] loop  wer= 15.86 cer=  7.33 sample='however due to the slow communication channels styles in the west coul'
+[final] ref0 'however due to the slow communication channels styles in the west coul'
+saved loop_rnnt_ckpt.pt
+DONE

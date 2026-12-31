@@ -1,0 +1,20 @@
+embed  missing: [] unexpected: []
+encoder missing: 0 [] unexpected: 0 []
+dec missing [] unexpected []
+joi missing [] unexpected []
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[pass1] wer 8.40 cer 4.13
+  ref: a tornado is a spinning column of very low pressure air which sucks the surrounding air in
+  hyp: a tornado is a spinning column of very low pressure air which sucks surrounding air inward
+  ref: former u s speaker of the house newt gingrich came in second with 32 percent
+  hyp: former us speaker of the house newt gingrich came in second with thirty two percent
+  ref: the island was first inhabited by the taínos and caribes the caribes were an arawakan spea
+  hyp: the island was first inhabited by the tianos and karibbeis the karibbees were an araquin s
+[loop] wer 20.65 cer 15.90
+  ref: a tornado is a spinning column of very low pressure air which sucks the surrounding air in
+  hyp: a tornado is a spinning column of very low pressure air which such a round an air inward a
+  ref: former u s speaker of the house newt gingrich came in second with 32 percent
+  hyp: f former us speaker of the house gingrich came in second with thirty two percent
+  ref: the island was first inhabited by the taínos and caribes the caribes were an arawakan spea
+  hyp: the island was first inhabited by the karibbe were an archwagen speaking people who had ar
+DONE

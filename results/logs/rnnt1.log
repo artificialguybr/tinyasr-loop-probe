@@ -1,0 +1,177 @@
+device: cuda
+embed  missing: [] unexpected: []
+encoder missing: 0 [] unexpected: 0 []
+dec [] []
+joi [] []
+warm start from /content/probe/loop_ckpt.pt
+trainable: 262658
+loading fleurs en_us
+`trust_remote_code` is not supported anymore.
+Please check that the Hugging Face dataset 'google/fleurs' isn't based on a loading script and remove `trust_remote_code`.
+If the dataset is based on a loading script, please ask the dataset author to remove it and convert it to a standard format like Parquet.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+`trust_remote_code` is not supported anymore.
+Please check that the Hugging Face dataset 'google/fleurs' isn't based on a loading script and remove `trust_remote_code`.
+If the dataset is based on a loading script, please ask the dataset author to remove it and convert it to a standard format like Parquet.
+[init] loop wer= 47.06 cer= 29.37 sample=''
+[init] ref0 'however due to the slow communication channels styles in the west coul'
+step 10 rnnt_loop 104.260 gn 116.81 |gate| 0.6397 lam 1.810 eta 1.428 4s
+step 20 rnnt_loop 68.753 gn 84.44 |gate| 0.6391 lam 1.806 eta 1.430 7s
+step 30 rnnt_loop 21.630 gn 62.93 |gate| 0.6409 lam 1.803 eta 1.430 9s
+step 40 rnnt_loop 41.291 gn 79.76 |gate| 0.6411 lam 1.801 eta 1.431 12s
+step 50 rnnt_loop 57.171 gn 77.87 |gate| 0.6426 lam 1.800 eta 1.432 16s
+step 60 rnnt_loop 32.223 gn 87.36 |gate| 0.6431 lam 1.799 eta 1.430 19s
+step 70 rnnt_loop 41.043 gn 69.28 |gate| 0.6449 lam 1.798 eta 1.430 21s
+step 80 rnnt_loop 40.567 gn 91.25 |gate| 0.6472 lam 1.797 eta 1.430 25s
+step 90 rnnt_loop 44.895 gn 85.54 |gate| 0.6473 lam 1.795 eta 1.432 28s
+step 100 rnnt_loop 9.452 gn 54.50 |gate| 0.6471 lam 1.794 eta 1.433 31s
+step 110 rnnt_loop 38.926 gn 73.29 |gate| 0.6466 lam 1.793 eta 1.433 34s
+step 120 rnnt_loop 11.240 gn 58.19 |gate| 0.6468 lam 1.792 eta 1.433 37s
+step 130 rnnt_loop 43.246 gn 75.34 |gate| 0.6488 lam 1.791 eta 1.433 41s
+step 140 rnnt_loop 17.943 gn 64.08 |gate| 0.6504 lam 1.790 eta 1.432 44s
+step 150 rnnt_loop 7.461 gn 49.41 |gate| 0.6520 lam 1.789 eta 1.432 47s
+step 160 rnnt_loop 60.991 gn 137.99 |gate| 0.6536 lam 1.789 eta 1.432 51s
+step 170 rnnt_loop 38.956 gn 74.64 |gate| 0.6544 lam 1.787 eta 1.432 54s
+step 180 rnnt_loop 14.403 gn 44.05 |gate| 0.6552 lam 1.786 eta 1.433 58s
+step 190 rnnt_loop 64.184 gn 123.13 |gate| 0.6548 lam 1.785 eta 1.433 61s
+step 200 rnnt_loop 23.182 gn 72.00 |gate| 0.6539 lam 1.785 eta 1.433 65s
+step 210 rnnt_loop 18.076 gn 71.76 |gate| 0.6541 lam 1.786 eta 1.433 68s
+step 220 rnnt_loop 33.786 gn 70.89 |gate| 0.6554 lam 1.785 eta 1.434 71s
+step 230 rnnt_loop 50.348 gn 80.72 |gate| 0.6559 lam 1.784 eta 1.435 74s
+step 240 rnnt_loop 63.868 gn 97.43 |gate| 0.6557 lam 1.786 eta 1.434 78s
+step 250 rnnt_loop 29.118 gn 60.78 |gate| 0.6566 lam 1.786 eta 1.434 81s
+step 260 rnnt_loop 7.433 gn 39.14 |gate| 0.6561 lam 1.786 eta 1.433 84s
+step 270 rnnt_loop 19.017 gn 60.49 |gate| 0.6568 lam 1.786 eta 1.433 86s
+step 280 rnnt_loop 22.260 gn 69.33 |gate| 0.6583 lam 1.785 eta 1.433 90s
+step 290 rnnt_loop 7.479 gn 55.83 |gate| 0.6586 lam 1.786 eta 1.433 93s
+step 300 rnnt_loop 58.299 gn 79.62 |gate| 0.6586 lam 1.786 eta 1.432 96s
+step 310 rnnt_loop 29.022 gn 54.49 |gate| 0.6577 lam 1.787 eta 1.432 99s
+step 320 rnnt_loop 59.458 gn 64.14 |gate| 0.6576 lam 1.787 eta 1.429 103s
+step 330 rnnt_loop 25.311 gn 41.28 |gate| 0.6576 lam 1.787 eta 1.427 106s
+step 340 rnnt_loop 11.662 gn 34.62 |gate| 0.6567 lam 1.788 eta 1.427 109s
+step 350 rnnt_loop 24.232 gn 76.13 |gate| 0.6569 lam 1.789 eta 1.426 112s
+step 360 rnnt_loop 16.133 gn 75.56 |gate| 0.6573 lam 1.791 eta 1.425 115s
+step 370 rnnt_loop 31.568 gn 78.01 |gate| 0.6590 lam 1.793 eta 1.424 119s
+step 380 rnnt_loop 91.095 gn 113.40 |gate| 0.6605 lam 1.795 eta 1.424 122s
+step 390 rnnt_loop 18.255 gn 42.00 |gate| 0.6599 lam 1.796 eta 1.424 125s
+step 400 rnnt_loop 29.417 gn 62.20 |gate| 0.6608 lam 1.797 eta 1.422 129s
+step 410 rnnt_loop 5.182 gn 50.03 |gate| 0.6628 lam 1.798 eta 1.422 133s
+step 420 rnnt_loop 39.376 gn 82.78 |gate| 0.6639 lam 1.800 eta 1.422 136s
+step 430 rnnt_loop 30.219 gn 80.28 |gate| 0.6644 lam 1.801 eta 1.422 139s
+step 440 rnnt_loop 24.831 gn 57.01 |gate| 0.6645 lam 1.803 eta 1.422 142s
+step 450 rnnt_loop 33.414 gn 90.22 |gate| 0.6660 lam 1.804 eta 1.422 145s
+step 460 rnnt_loop 10.651 gn 81.10 |gate| 0.6670 lam 1.806 eta 1.423 149s
+step 470 rnnt_loop 36.760 gn 77.05 |gate| 0.6675 lam 1.806 eta 1.423 152s
+step 480 rnnt_loop 5.491 gn 44.72 |gate| 0.6677 lam 1.807 eta 1.423 155s
+step 490 rnnt_loop 8.642 gn 46.87 |gate| 0.6676 lam 1.809 eta 1.421 159s
+step 500 rnnt_loop 30.869 gn 81.42 |gate| 0.6677 lam 1.810 eta 1.420 162s
+[step500] loop wer= 16.80 cer=  7.88 sample='however due to the slow communication channels styles in the west coul'
+[step500] ref0 'however due to the slow communication channels styles in the west coul'
+step 510 rnnt_loop 8.394 gn 35.37 |gate| 0.6694 lam 1.810 eta 1.419 182s
+step 520 rnnt_loop 21.820 gn 91.11 |gate| 0.6702 lam 1.811 eta 1.419 185s
+step 530 rnnt_loop 81.370 gn 81.47 |gate| 0.6698 lam 1.812 eta 1.419 188s
+step 540 rnnt_loop 31.918 gn 95.42 |gate| 0.6697 lam 1.816 eta 1.418 191s
+step 550 rnnt_loop 26.882 gn 108.14 |gate| 0.6699 lam 1.817 eta 1.417 195s
+step 560 rnnt_loop 26.511 gn 72.05 |gate| 0.6700 lam 1.817 eta 1.417 198s
+step 570 rnnt_loop 13.388 gn 41.42 |gate| 0.6703 lam 1.818 eta 1.417 201s
+step 580 rnnt_loop 3.525 gn 40.79 |gate| 0.6721 lam 1.821 eta 1.417 204s
+step 590 rnnt_loop 13.587 gn 30.38 |gate| 0.6741 lam 1.823 eta 1.417 207s
+step 600 rnnt_loop 5.586 gn 64.72 |gate| 0.6738 lam 1.825 eta 1.413 210s
+step 610 rnnt_loop 12.371 gn 60.78 |gate| 0.6729 lam 1.826 eta 1.409 213s
+step 620 rnnt_loop 36.473 gn 63.78 |gate| 0.6731 lam 1.828 eta 1.408 216s
+step 630 rnnt_loop 40.527 gn 93.43 |gate| 0.6730 lam 1.830 eta 1.407 220s
+step 640 rnnt_loop 4.295 gn 45.56 |gate| 0.6727 lam 1.832 eta 1.407 223s
+step 650 rnnt_loop 24.989 gn 64.42 |gate| 0.6730 lam 1.832 eta 1.407 225s
+step 660 rnnt_loop 5.525 gn 35.22 |gate| 0.6735 lam 1.834 eta 1.407 228s
+step 670 rnnt_loop 30.214 gn 80.50 |gate| 0.6736 lam 1.835 eta 1.407 232s
+step 680 rnnt_loop 22.978 gn 70.55 |gate| 0.6741 lam 1.838 eta 1.407 235s
+step 690 rnnt_loop 5.625 gn 29.19 |gate| 0.6738 lam 1.840 eta 1.406 238s
+step 700 rnnt_loop 14.068 gn 34.80 |gate| 0.6742 lam 1.841 eta 1.407 241s
+step 710 rnnt_loop 18.468 gn 47.13 |gate| 0.6748 lam 1.841 eta 1.407 245s
+step 720 rnnt_loop 33.809 gn 75.12 |gate| 0.6750 lam 1.843 eta 1.406 248s
+step 730 rnnt_loop 4.267 gn 38.15 |gate| 0.6762 lam 1.846 eta 1.406 251s
+step 740 rnnt_loop 28.163 gn 83.04 |gate| 0.6777 lam 1.849 eta 1.405 254s
+step 750 rnnt_loop 16.577 gn 72.52 |gate| 0.6802 lam 1.851 eta 1.405 257s
+step 760 rnnt_loop 19.210 gn 53.66 |gate| 0.6818 lam 1.853 eta 1.405 261s
+step 770 rnnt_loop 29.605 gn 93.70 |gate| 0.6816 lam 1.855 eta 1.405 264s
+step 780 rnnt_loop 26.740 gn 64.44 |gate| 0.6825 lam 1.856 eta 1.404 267s
+step 790 rnnt_loop 20.518 gn 64.98 |gate| 0.6830 lam 1.857 eta 1.404 271s
+step 800 rnnt_loop 4.830 gn 33.30 |gate| 0.6829 lam 1.859 eta 1.404 274s
+step 810 rnnt_loop 10.053 gn 34.59 |gate| 0.6824 lam 1.861 eta 1.404 277s
+step 820 rnnt_loop 8.576 gn 37.92 |gate| 0.6832 lam 1.863 eta 1.403 280s
+step 830 rnnt_loop 30.048 gn 99.66 |gate| 0.6847 lam 1.865 eta 1.402 284s
+step 840 rnnt_loop 23.885 gn 76.59 |gate| 0.6857 lam 1.867 eta 1.401 286s
+step 850 rnnt_loop 1.392 gn 18.15 |gate| 0.6855 lam 1.870 eta 1.401 289s
+step 860 rnnt_loop 21.717 gn 77.67 |gate| 0.6858 lam 1.871 eta 1.401 292s
+step 870 rnnt_loop 39.185 gn 126.31 |gate| 0.6876 lam 1.874 eta 1.400 296s
+step 880 rnnt_loop 39.846 gn 149.75 |gate| 0.6885 lam 1.876 eta 1.401 299s
+step 890 rnnt_loop 13.899 gn 75.40 |gate| 0.6876 lam 1.878 eta 1.401 302s
+step 900 rnnt_loop 26.743 gn 80.11 |gate| 0.6866 lam 1.880 eta 1.401 305s
+step 910 rnnt_loop 13.806 gn 65.40 |gate| 0.6867 lam 1.882 eta 1.400 308s
+step 920 rnnt_loop 11.082 gn 38.56 |gate| 0.6873 lam 1.885 eta 1.400 311s
+step 930 rnnt_loop 19.033 gn 63.65 |gate| 0.6882 lam 1.888 eta 1.400 315s
+step 940 rnnt_loop 57.109 gn 98.21 |gate| 0.6897 lam 1.890 eta 1.399 318s
+step 950 rnnt_loop 46.363 gn 98.86 |gate| 0.6914 lam 1.893 eta 1.398 321s
+step 960 rnnt_loop 2.305 gn 34.12 |gate| 0.6928 lam 1.895 eta 1.397 325s
+step 970 rnnt_loop 4.335 gn 23.06 |gate| 0.6930 lam 1.896 eta 1.396 327s
+step 980 rnnt_loop 30.784 gn 93.01 |gate| 0.6912 lam 1.897 eta 1.396 331s
+step 990 rnnt_loop 35.176 gn 74.69 |gate| 0.6918 lam 1.900 eta 1.395 334s
+step 1000 rnnt_loop 15.599 gn 57.59 |gate| 0.6933 lam 1.904 eta 1.393 338s
+[step1000] loop wer= 17.51 cer=  8.61 sample='however due to the slow communication channels styles in the west coul'
+[step1000] ref0 'however due to the slow communication channels styles in the west coul'
+step 1010 rnnt_loop 16.199 gn 79.35 |gate| 0.6948 lam 1.907 eta 1.391 357s
+step 1020 rnnt_loop 39.764 gn 84.08 |gate| 0.6965 lam 1.909 eta 1.390 361s
+step 1030 rnnt_loop 38.183 gn 88.59 |gate| 0.6988 lam 1.909 eta 1.389 364s
+step 1040 rnnt_loop 24.621 gn 85.94 |gate| 0.7007 lam 1.912 eta 1.388 367s
+step 1050 rnnt_loop 5.349 gn 31.14 |gate| 0.7006 lam 1.915 eta 1.387 371s
+step 1060 rnnt_loop 20.343 gn 40.23 |gate| 0.6987 lam 1.918 eta 1.387 374s
+step 1070 rnnt_loop 8.878 gn 52.41 |gate| 0.6977 lam 1.921 eta 1.386 377s
+step 1080 rnnt_loop 38.627 gn 125.00 |gate| 0.6977 lam 1.923 eta 1.386 381s
+step 1090 rnnt_loop 5.499 gn 46.65 |gate| 0.6988 lam 1.924 eta 1.384 384s
+step 1100 rnnt_loop 27.183 gn 98.17 |gate| 0.6988 lam 1.925 eta 1.381 388s
+step 1110 rnnt_loop 6.232 gn 38.34 |gate| 0.6984 lam 1.927 eta 1.380 391s
+step 1120 rnnt_loop 16.207 gn 47.34 |gate| 0.6980 lam 1.929 eta 1.379 393s
+step 1130 rnnt_loop 28.769 gn 86.91 |gate| 0.6973 lam 1.931 eta 1.378 397s
+step 1140 rnnt_loop 21.723 gn 102.11 |gate| 0.6967 lam 1.932 eta 1.378 400s
+step 1150 rnnt_loop 19.668 gn 68.91 |gate| 0.6955 lam 1.933 eta 1.378 404s
+step 1160 rnnt_loop 3.466 gn 35.42 |gate| 0.6951 lam 1.935 eta 1.378 407s
+step 1170 rnnt_loop 23.269 gn 63.96 |gate| 0.6960 lam 1.939 eta 1.377 410s
+step 1180 rnnt_loop 9.211 gn 48.25 |gate| 0.6972 lam 1.941 eta 1.377 413s
+step 1190 rnnt_loop 30.080 gn 97.81 |gate| 0.6972 lam 1.943 eta 1.376 417s
+step 1200 rnnt_loop 17.971 gn 85.08 |gate| 0.6959 lam 1.946 eta 1.375 420s
+step 1210 rnnt_loop 2.942 gn 37.58 |gate| 0.6956 lam 1.950 eta 1.374 424s
+step 1220 rnnt_loop 12.732 gn 68.90 |gate| 0.6959 lam 1.953 eta 1.374 427s
+step 1230 rnnt_loop 26.540 gn 75.71 |gate| 0.6942 lam 1.954 eta 1.374 430s
+step 1240 rnnt_loop 3.470 gn 22.08 |gate| 0.6938 lam 1.956 eta 1.374 433s
+step 1250 rnnt_loop 13.953 gn 46.52 |gate| 0.6944 lam 1.959 eta 1.374 436s
+step 1260 rnnt_loop 15.914 gn 113.00 |gate| 0.6953 lam 1.962 eta 1.373 439s
+step 1270 rnnt_loop 22.066 gn 95.96 |gate| 0.6966 lam 1.963 eta 1.373 442s
+step 1280 rnnt_loop 12.119 gn 88.87 |gate| 0.6967 lam 1.964 eta 1.373 445s
+step 1290 rnnt_loop 23.647 gn 76.93 |gate| 0.6960 lam 1.967 eta 1.373 448s
+step 1300 rnnt_loop 24.381 gn 70.61 |gate| 0.6965 lam 1.968 eta 1.371 451s
+step 1310 rnnt_loop 1.728 gn 25.07 |gate| 0.6974 lam 1.970 eta 1.371 455s
+step 1320 rnnt_loop 27.730 gn 105.21 |gate| 0.6973 lam 1.972 eta 1.371 458s
+step 1330 rnnt_loop 40.041 gn 112.16 |gate| 0.6959 lam 1.972 eta 1.372 462s
+step 1340 rnnt_loop 2.146 gn 32.66 |gate| 0.6946 lam 1.973 eta 1.372 465s
+step 1350 rnnt_loop 17.664 gn 78.78 |gate| 0.6935 lam 1.974 eta 1.371 468s
+step 1360 rnnt_loop 22.446 gn 110.56 |gate| 0.6943 lam 1.976 eta 1.370 471s
+step 1370 rnnt_loop 6.755 gn 37.09 |gate| 0.6955 lam 1.978 eta 1.370 475s
+step 1380 rnnt_loop 18.629 gn 92.05 |gate| 0.6976 lam 1.979 eta 1.370 478s
+step 1390 rnnt_loop 5.106 gn 34.23 |gate| 0.6990 lam 1.981 eta 1.370 481s
+step 1400 rnnt_loop 2.295 gn 41.79 |gate| 0.6997 lam 1.982 eta 1.370 484s
+step 1410 rnnt_loop 8.609 gn 45.59 |gate| 0.7011 lam 1.984 eta 1.369 488s
+step 1420 rnnt_loop 16.771 gn 64.94 |gate| 0.7025 lam 1.987 eta 1.367 491s
+step 1430 rnnt_loop 5.025 gn 39.96 |gate| 0.7031 lam 1.990 eta 1.366 493s
+step 1440 rnnt_loop 16.684 gn 79.52 |gate| 0.7025 lam 1.991 eta 1.365 497s
+step 1450 rnnt_loop 16.239 gn 119.26 |gate| 0.7029 lam 1.995 eta 1.365 500s
+step 1460 rnnt_loop 11.036 gn 47.76 |gate| 0.7039 lam 1.997 eta 1.364 503s
+step 1470 rnnt_loop 14.215 gn 55.34 |gate| 0.7040 lam 1.998 eta 1.364 506s
+step 1480 rnnt_loop 23.318 gn 89.14 |gate| 0.7027 lam 2.000 eta 1.360 509s
+step 1490 rnnt_loop 5.303 gn 57.91 |gate| 0.7018 lam 2.002 eta 1.357 513s
+step 1500 rnnt_loop 31.601 gn 84.71 |gate| 0.7018 lam 2.004 eta 1.355 516s
+[step1500] loop wer= 17.63 cer=  8.81 sample='however due to the slow communication channels styles in the west coul'
+[step1500] ref0 'however due to the slow communication channels styles in the west coul'
+[final] loop wer= 17.63 cer=  8.81 sample='however due to the slow communication channels styles in the west coul'
+[final] ref0 'however due to the slow communication channels styles in the west coul'
+saved loop_rnnt_ckpt.pt
+DONE

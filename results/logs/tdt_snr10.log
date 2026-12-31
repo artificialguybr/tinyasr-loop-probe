@@ -1,0 +1,21 @@
+embed  missing: [] unexpected: []
+encoder missing: 0 [] unexpected: 0 []
+dec missing [] unexpected []
+joi missing [] unexpected []
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+noise SNR=10.0 dB applied
+[pass1] wer 16.27 cer 8.22
+  ref: however due to the slow communication channels styles in the west could lag behind by 25 t
+  hyp: however due to the slow communication channel styles in the west could rag behind by 25 to
+  ref: all nouns alongside the word sie for you always begin with a capital letter even in the mi
+  hyp: all nouns alongside the world saved for you always begin with a capital weather even in th
+  ref: to the north and within easy reach is the romantic and fascinating town of sintra and whic
+  hyp: to the north and within easyreach is a romantic and fascinating town of santra and which w
+[loop] wer 26.50 cer 18.09
+  ref: however due to the slow communication channels styles in the west could lag behind by 25 t
+  hyp: however due to the slow communication channel styles in the west could rag behind by 25 to
+  ref: all nouns alongside the word sie for you always begin with a capital letter even in the mi
+  hyp: all nouns alongside the world save for you always begin with a capital weather even in the
+  ref: to the north and within easy reach is the romantic and fascinating town of sintra and whic
+  hyp: to the north and within easy reach is a romantic and fascinating town of santra and which 
+DONE
