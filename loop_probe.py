@@ -229,18 +229,28 @@ def greedy(logits, out_lens, vocab):
     return [vocab.decode_greedy(row[:int(l)]) for row, l in zip(ids, out_lens)]
 
 
+def _ed(a, b):
+    dp = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        prev = dp[0]; dp[0] = i
+        for j, y in enumerate(b, 1):
+            cur = dp[j]; dp[j] = min(dp[j] + 1, dp[j - 1] + 1, prev + (x != y)); prev = cur
+    return dp[-1]
+
+
 def wer(refs, hyps):
-    def ed(a, b):
-        dp = list(range(len(b) + 1))
-        for i, x in enumerate(a, 1):
-            prev = dp[0]; dp[0] = i
-            for j, y in enumerate(b, 1):
-                cur = dp[j]; dp[j] = min(dp[j] + 1, dp[j - 1] + 1, prev + (x != y)); prev = cur
-        return dp[-1]
     e = n = 0
     for r, h in zip(refs, hyps):
         r = norm_text(r).split(); h = norm_text(h).split()
-        e += ed(r, h); n += len(r)
+        e += _ed(r, h); n += len(r)
+    return 100.0 * e / max(n, 1)
+
+
+def cer(refs, hyps):
+    e = n = 0
+    for r, h in zip(refs, hyps):
+        r = norm_text(r); h = norm_text(h)
+        e += _ed(r, h); n += len(r)
     return 100.0 * e / max(n, 1)
 
 
@@ -317,7 +327,7 @@ def main():
              te[i].get("raw_transcription") or te[i]["transcription"]) for i in range(nt)]
     print("train", len(train), "test", len(test), flush=True)
 
-    uniq = sorted(set("".join(norm_text(t) for _, t in train).replace(" ", "")))
+    uniq = sorted(set("".join(norm_text(t) for _, t in train)))
     vocab = Vocab(uniq)
     V = len(vocab.itos)
     print("vocab size", V, "".join(vocab.itos[1:])[:80], flush=True)
@@ -357,6 +367,7 @@ def main():
     @torch.no_grad()
     def evaluate(tag):
         refs = [t for _, t in test]
+        print(f"[{tag}] ref0  {norm_text(refs[0])[:70]!r}", flush=True)
         for mode in ("pass1", "loop"):
             hyps, losses = [], []
             for s in range(0, len(test), 8):
@@ -367,7 +378,7 @@ def main():
                 logits = head(o)
                 losses.append(float(ctc_loss(logits, ol, Y, Yl)))
                 hyps.extend(greedy(logits, ol, vocab))
-            print(f"[{tag}] {mode:5s} wer={wer(refs, hyps):6.2f} ctc_loss={np.mean(losses):.3f} sample={hyps[0][:60]!r}", flush=True)
+            print(f"[{tag}] {mode:5s} wer={wer(refs, hyps):6.2f} cer={cer(refs, hyps):6.2f} ctc_loss={np.mean(losses):.3f} sample={hyps[0][:70]!r}", flush=True)
 
     evaluate("init")
     if args.anomaly:
@@ -415,6 +426,9 @@ def main():
         if step % args.eval_every == 0:
             evaluate(f"step{step}")
     evaluate("final")
+    torch.save({"loop": loop.state_dict(), "head": head.state_dict(), "vocab": vocab.itos},
+               "/content/probe/loop_ckpt.pt")
+    print("saved /content/probe/loop_ckpt.pt", flush=True)
     print("DONE", flush=True)
 
 
