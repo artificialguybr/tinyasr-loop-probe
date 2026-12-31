@@ -255,7 +255,8 @@ def cer(refs, hyps):
 
 
 def collate(batch, vocab):
-    feats = [fbank(w).float().clone() for w, _ in batch]
+    feats = [f if isinstance(f, torch.Tensor) else fbank(f) for f, _ in batch]
+    feats = [f.float().clone() for f in feats]
     lens = torch.tensor([f.shape[0] for f in feats], dtype=torch.long)
     T = int(lens.max())
     X = torch.zeros(len(feats), T, 80)
@@ -326,6 +327,10 @@ def main():
     test = [(np.asarray(te[i]["audio"]["array"], dtype=np.float32),
              te[i].get("raw_transcription") or te[i]["transcription"]) for i in range(nt)]
     print("train", len(train), "test", len(test), flush=True)
+    t0f = time.time()
+    train = [(fbank(w), t) for w, t in train]
+    test = [(fbank(w), t) for w, t in test]
+    print(f"fbank cached in {time.time()-t0f:.0f}s", flush=True)
 
     uniq = sorted(set("".join(norm_text(t) for _, t in train)))
     vocab = Vocab(uniq)
