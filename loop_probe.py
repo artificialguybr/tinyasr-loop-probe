@@ -353,14 +353,21 @@ def main():
             loss = 0.25 * l1_ + 0.75 * l2_ + 0.5 * F.relu(l2_ - l1_.detach())
         scaler.scale(loss).backward()
         scaler.unscale_(opt)
+        bad = []
+        for n_, p_ in list(loop.named_parameters()) + [("head." + n_, p_) for n_, p_ in head.named_parameters()]:
+            if p_.grad is not None and not torch.isfinite(p_.grad).all():
+                bad.append((n_, float(p_.grad.abs().max())))
+        if bad:
+            print(f"step {step} NONFINITE grads ({len(bad)}): {bad[:5]} loss={float(loss):.3f} "
+                  f"p1={float(l1_):.3f} p2={float(l2_):.3f}", flush=True)
+            break
         gn = torch.nn.utils.clip_grad_norm_(trainable, 1.0)
-        if not torch.isfinite(gn):
-            print(f"step {step} NONFINITE grad norm {float(gn)}", flush=True)
         scaler.step(opt); scaler.update()
         step += 1
-        if step % 20 == 0:
+        if step % 10 == 0:
             print(f"step {step} loss {float(loss):.3f} (p1 {float(l1_):.3f} p2 {float(l2_):.3f}) "
-                  f"gn {float(gn):.2f} scale {scaler.get_scale():.0f} {time.time()-t0:.0f}s", flush=True)
+                  f"gn {float(gn):.2f} |gate| {float(loop.gate.abs().max()):.4f} lam {float(loop.lam):.3f} "
+                  f"eta {float(loop.eta):.3f} |hw| {float(head.weight.abs().max()):.3f} {time.time()-t0:.0f}s", flush=True)
         if step % args.eval_every == 0:
             evaluate(f"step{step}")
     evaluate("final")
