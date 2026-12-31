@@ -7,7 +7,8 @@ InputGate (x0 + g*(x1-x0)), FiLM on pass 2, anchored blend of pass 1/2 outputs
 with a temporal-difference term, CTC head with 1/4 : 3/4 loss weights and a
 stop-grad penalty when pass 2 is worse than pass 1.
 """
-import argparse, contextlib, json, math, os, random, sys, time, types, unicodedata
+import argparse, contextlib, json, math, os, random, sys, time, types, unicodedata, warnings
+warnings.filterwarnings("ignore")
 import numpy as np
 import torch
 import torch.nn as nn
