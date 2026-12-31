@@ -335,6 +335,7 @@ def main():
             print(f"[{tag}] {mode:5s} wer={wer(refs, hyps):6.2f} ctc_loss={np.mean(losses):.3f} sample={hyps[0][:60]!r}", flush=True)
 
     evaluate("init")
+    torch.autograd.set_detect_anomaly(True)
     step = 0
     t0 = time.time()
     while step < args.steps:
@@ -351,7 +352,13 @@ def main():
             o2, l2 = encode(emb, lang, enc, X, lens, li, loop, use_loop=True)
             l2_ = ctc_loss(head(o2), l2, Y, Yl)
             loss = 0.25 * l1_ + 0.75 * l2_ + 0.5 * F.relu(l2_ - l1_.detach())
-        scaler.scale(loss).backward()
+        try:
+            scaler.scale(loss).backward()
+        except RuntimeError as e:
+            import traceback as _tb
+            print("BACKWARD FAILED at step", step, ":", str(e)[:2000], flush=True)
+            _tb.print_exc()
+            break
         scaler.unscale_(opt)
         bad = []
         for n_, p_ in list(loop.named_parameters()) + [("head." + n_, p_) for n_, p_ in head.named_parameters()]:
