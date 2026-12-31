@@ -310,6 +310,22 @@ def main():
     emb.eval(); enc.eval(); loop.eval(); head.train()
     trainable = [p for p in list(loop.parameters()) + list(head.parameters()) if p.requires_grad]
     print("trainable params:", sum(p.numel() for p in trainable), flush=True)
+    nan_hits = []
+
+    def _mk(name):
+        def _h(mod, gi, go):
+            if gi and gi[0] is not None and not torch.isfinite(gi[0]).all():
+                nan_hits.append(name)
+        return _h
+
+    for nm, md in loop.mod2.named_modules():
+        if nm:
+            md.register_full_backward_hook(_mk('mod2.' + nm))
+    for i in (4, 5):
+        for nm, md in enc.encoders[i].named_modules():
+            if nm:
+                md.register_full_backward_hook(_mk(f'stk{i}.' + nm))
+    head.register_full_backward_hook(_mk('head'))
     opt = torch.optim.AdamW(trainable, lr=args.lr, weight_decay=0.01)
     use_amp = bool(args.fp16 and dev == "cuda")
     try:
@@ -365,8 +381,9 @@ def main():
             if p_.grad is not None and not torch.isfinite(p_.grad).all():
                 bad.append((n_, float(p_.grad.abs().max())))
         if bad:
-            print(f"step {step} NONFINITE grads ({len(bad)}): {bad[:5]} loss={float(loss):.3f} "
+            print(f"step {step} NONFINITE grads ({len(bad)}): {[b[0] for b in bad[:12]]} loss={float(loss):.3f} "
                   f"p1={float(l1_):.3f} p2={float(l2_):.3f}", flush=True)
+            print("NAN HITS (backward order):", nan_hits[:14], flush=True)
             break
         gn = torch.nn.utils.clip_grad_norm_(trainable, 1.0)
         scaler.step(opt); scaler.update()
