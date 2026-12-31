@@ -274,6 +274,8 @@ def main():
     ap.add_argument("--eval-every", type=int, default=100)
     ap.add_argument("--fp16", action="store_true")
     ap.add_argument("--smoke", action="store_true", help="tiny random tensors, no data")
+    ap.add_argument("--anomaly", action="store_true")
+    ap.add_argument("--hooks", action="store_true")
     args = ap.parse_args()
     torch.manual_seed(0); random.seed(0)
     dev = "cuda" if torch.cuda.is_available() else "cpu"
@@ -334,14 +336,15 @@ def main():
                 nan_hits.append(name)
         return _h
 
-    for nm, md in loop.mod2.named_modules():
-        if nm:
-            md.register_full_backward_hook(_mk('mod2.' + nm))
-    for i in (4, 5):
-        for nm, md in enc.encoders[i].named_modules():
+    if args.hooks:
+        for nm, md in loop.mod2.named_modules():
             if nm:
-                md.register_full_backward_hook(_mk(f'stk{i}.' + nm))
-    head.register_full_backward_hook(_mk('head'))
+                md.register_full_backward_hook(_mk('mod2.' + nm))
+        for i in (4, 5):
+            for nm, md in enc.encoders[i].named_modules():
+                if nm:
+                    md.register_full_backward_hook(_mk(f'stk{i}.' + nm))
+        head.register_full_backward_hook(_mk('head'))
     opt = torch.optim.AdamW(trainable, lr=args.lr, weight_decay=0.01)
     use_amp = bool(args.fp16 and dev == "cuda")
     try:
@@ -367,7 +370,8 @@ def main():
             print(f"[{tag}] {mode:5s} wer={wer(refs, hyps):6.2f} ctc_loss={np.mean(losses):.3f} sample={hyps[0][:60]!r}", flush=True)
 
     evaluate("init")
-    torch.autograd.set_detect_anomaly(True)
+    if args.anomaly:
+        torch.autograd.set_detect_anomaly(True)
     step = 0
     t0 = time.time()
     while step < args.steps:
